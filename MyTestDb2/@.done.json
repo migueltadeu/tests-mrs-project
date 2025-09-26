@@ -1,0 +1,23 @@
+{
+    "end": "2025-09-26 12:26:57",
+    "dataBytes": 0,
+    "tableDataBytes": {
+        "MyTestDb2": {
+            "Contacts": 0,
+            "Addresses": 0,
+            "Notes": 0
+        }
+    },
+    "tableRows": {
+        "MyTestDb2": {
+            "Contacts": 0,
+            "Addresses": 0,
+            "Notes": 0
+        }
+    },
+    "chunkFileBytes": {
+        "MyTestDb2@Addresses@@0.tsv.zst": 0,
+        "MyTestDb2@Contacts@@0.tsv.zst": 0,
+        "MyTestDb2@Notes@@0.tsv.zst": 0
+    }
+}

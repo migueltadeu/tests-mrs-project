@@ -1,0 +1,31 @@
+{
+    "schema": "MyTestDb2",
+    "includesDdl": true,
+    "includesViewsDdl": true,
+    "includesData": true,
+    "tables": [
+        "Notes",
+        "Addresses",
+        "Contacts"
+    ],
+    "views": [
+        "ContactNotes",
+        "ContactBasicInfo",
+        "ContactsWithEmail"
+    ],
+    "events": [],
+    "functions": [
+        "format_name"
+    ],
+    "procedures": [
+        "GetAllContacts"
+    ],
+    "basenames": {
+        "Notes": "MyTestDb2@Notes",
+        "Addresses": "MyTestDb2@Addresses",
+        "Contacts": "MyTestDb2@Contacts",
+        "ContactNotes": "MyTestDb2@ContactNotes",
+        "ContactBasicInfo": "MyTestDb2@ContactBasicInfo",
+        "ContactsWithEmail": "MyTestDb2@ContactsWithEmail"
+    }
+}

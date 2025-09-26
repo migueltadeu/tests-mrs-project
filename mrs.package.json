@@ -1,0 +1,30 @@
+{
+    "name": "testProject",
+    "version": "1.0.0",
+    "restServices": [
+        {
+            "serviceName": "/myService1",
+            "fileName": "myService1.service.mrs.sql"
+        },
+        {
+            "serviceName": "/myService2",
+            "fileName": "myService2.service.mrs.sql"
+        }
+    ],
+    "schemas": [
+        {
+            "schemaName": "MyTestDb1",
+            "path": "MyTestDb1",
+            "format": "dump"
+        },
+        {
+            "schemaName": "MyTestDb2",
+            "path": "MyTestDb2",
+            "format": "dump"
+        }
+    ],
+    "creationDate": "2025-09-26 12:26:57",
+    "publisher": "Oracle",
+    "description": "This is a test project",
+    "icon": "appIcon.svg"
+}
